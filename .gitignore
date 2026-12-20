@@ -1,0 +1,4 @@
+# Nunca subir datos de conexión
+.env
+config/conexion.local.php
+*.log
